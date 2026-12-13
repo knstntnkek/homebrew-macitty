@@ -1,6 +1,6 @@
 cask "macitty" do
-  version "1.2"
-  sha256 "2c2e4e39dd5199b9d160bff98f96ea6654b53b734b7b3bdecd4a8a5e8820b2c8"
+  version "1.2.1"
+  sha256 "4e2d0bcb4df88972418433412673bb5b9a403d502317f8d300f3df71b0512119"
 
   url "https://macitty.app/MaciTTY-#{version}.dmg"
   name "MaciTTY"
